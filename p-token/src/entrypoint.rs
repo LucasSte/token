@@ -13,7 +13,6 @@ use {
 program_entrypoint!(process_instruction);
 // Do not allocate memory.
 no_allocator!();
-// Use the no_std panic handler.
 nostd_panic_handler!();
 
 /// Log an error.
