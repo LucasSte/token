@@ -1,0 +1,111 @@
+  tic-tac-toe
+4mDFL4fe14MgDuujRSR5Bu1GvsUgfYWeAeHE5qpXi71djK3LQgkP5zq2aVg3q7C9EtLULYNneJqWbnLRA6ATaTvv
+[
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe invoke [1]',
+  'Program log: Instruction: SetupGame',
+  'Program 11111111111111111111111111111111 invoke [2]',
+  'Program 11111111111111111111111111111111 success',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe consumed 5929 of 200000 compute units',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe success'
+]
+    ✔ setup game! (121ms)
+play
+[
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe invoke [1]',
+  'Program log: Instruction: Play',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe consumed 2435 of 200000 compute units',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe success'
+]
+play
+[
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe invoke [1]',
+  'Program log: Instruction: Play',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe consumed 2492 of 200000 compute units',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe success'
+]
+play
+[
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe invoke [1]',
+  'Program log: Instruction: Play',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe consumed 2570 of 200000 compute units',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe success'
+]
+play
+[
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe invoke [1]',
+  'Program log: Instruction: Play',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe consumed 2628 of 200000 compute units',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe success'
+]
+play
+[
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe invoke [1]',
+  'Program log: Instruction: Play',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe consumed 2419 of 200000 compute units',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe success'
+]
+    ✔ player one wins! (2880ms)
+play
+[
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe invoke [1]',
+  'Program log: Instruction: Play',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe consumed 2435 of 200000 compute units',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe success'
+]
+play
+[
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe invoke [1]',
+  'Program log: Instruction: Play',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe consumed 2482 of 200000 compute units',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe success'
+]
+play
+[
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe invoke [1]',
+  'Program log: Instruction: Play',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe consumed 2538 of 200000 compute units',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe success'
+]
+play
+[
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe invoke [1]',
+  'Program log: Instruction: Play',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe consumed 2605 of 200000 compute units',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe success'
+]
+play
+[
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe invoke [1]',
+  'Program log: Instruction: Play',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe consumed 2655 of 200000 compute units',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe success'
+]
+play
+[
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe invoke [1]',
+  'Program log: Instruction: Play',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe consumed 2734 of 200000 compute units',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe success'
+]
+play
+[
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe invoke [1]',
+  'Program log: Instruction: Play',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe consumed 2794 of 200000 compute units',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe success'
+]
+play
+[
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe invoke [1]',
+  'Program log: Instruction: Play',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe consumed 2845 of 200000 compute units',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe success'
+]
+play
+[
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe invoke [1]',
+  'Program log: Instruction: Play',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe consumed 3043 of 200000 compute units',
+  'Program 6SFA2BngmW9kcTB1R2WT1t13q6FVF3r3jgqvMNfUcRfe success'
+]
+    ✔ tie (4578ms)

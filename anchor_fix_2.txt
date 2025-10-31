@@ -1,0 +1,111 @@
+  tic-tac-toe
+5pMqpL2kzBz2hZCQ2gbt98131mpp9vqx732Gb2cnZ5A6G44cHiWKxYfZqokiQHm4D88zD5eoRA6hiwgc42Tj7jGf
+[
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk invoke [1]',
+  'Program log: Instruction: SetupGame',
+  'Program 11111111111111111111111111111111 invoke [2]',
+  'Program 11111111111111111111111111111111 success',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk consumed 5937 of 200000 compute units',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk success'
+]
+    ✔ setup game! (136ms)
+play
+[
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk invoke [1]',
+  'Program log: Instruction: Play',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk consumed 2436 of 200000 compute units',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk success'
+]
+play
+[
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk invoke [1]',
+  'Program log: Instruction: Play',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk consumed 2493 of 200000 compute units',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk success'
+]
+play
+[
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk invoke [1]',
+  'Program log: Instruction: Play',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk consumed 2571 of 200000 compute units',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk success'
+]
+play
+[
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk invoke [1]',
+  'Program log: Instruction: Play',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk consumed 2629 of 200000 compute units',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk success'
+]
+play
+[
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk invoke [1]',
+  'Program log: Instruction: Play',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk consumed 2420 of 200000 compute units',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk success'
+]
+    ✔ player one wins! (2903ms)
+play
+[
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk invoke [1]',
+  'Program log: Instruction: Play',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk consumed 2436 of 200000 compute units',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk success'
+]
+play
+[
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk invoke [1]',
+  'Program log: Instruction: Play',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk consumed 2483 of 200000 compute units',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk success'
+]
+play
+[
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk invoke [1]',
+  'Program log: Instruction: Play',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk consumed 2539 of 200000 compute units',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk success'
+]
+play
+[
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk invoke [1]',
+  'Program log: Instruction: Play',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk consumed 2606 of 200000 compute units',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk success'
+]
+play
+[
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk invoke [1]',
+  'Program log: Instruction: Play',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk consumed 2656 of 200000 compute units',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk success'
+]
+play
+[
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk invoke [1]',
+  'Program log: Instruction: Play',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk consumed 2735 of 200000 compute units',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk success'
+]
+play
+[
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk invoke [1]',
+  'Program log: Instruction: Play',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk consumed 2795 of 200000 compute units',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk success'
+]
+play
+[
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk invoke [1]',
+  'Program log: Instruction: Play',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk consumed 2846 of 200000 compute units',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk success'
+]
+play
+[
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk invoke [1]',
+  'Program log: Instruction: Play',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk consumed 3044 of 200000 compute units',
+  'Program GuwQDFxMcieyPFUpiuTztnVsQNNfGfFPfmcwjVtHEDYk success'
+]
+    ✔ tie (4633ms)

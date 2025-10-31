@@ -1,0 +1,110 @@
+2zB6yCy5532G23nKSjNCTsrfBt1cLtWj7oNftiW5Gm4jPBLHbTHugNMoGXewDFkZfYLxRFRrQMhuVF5CJpu9RA4G
+[
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 invoke [1]',
+  'Program log: Instruction: SetupGame',
+  'Program 11111111111111111111111111111111 invoke [2]',
+  'Program 11111111111111111111111111111111 success',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 consumed 5954 of 200000 compute units',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 success'
+]
+    ✔ setup game! (475ms)
+play
+[
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 invoke [1]',
+  'Program log: Instruction: Play',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 consumed 2472 of 200000 compute units',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 success'
+]
+play
+[
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 invoke [1]',
+  'Program log: Instruction: Play',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 consumed 2531 of 200000 compute units',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 success'
+]
+play
+[
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 invoke [1]',
+  'Program log: Instruction: Play',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 consumed 2611 of 200000 compute units',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 success'
+]
+play
+[
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 invoke [1]',
+  'Program log: Instruction: Play',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 consumed 2671 of 200000 compute units',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 success'
+]
+play
+[
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 invoke [1]',
+  'Program log: Instruction: Play',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 consumed 2465 of 200000 compute units',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 success'
+]
+    ✔ player one wins! (2888ms)
+play
+[
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 invoke [1]',
+  'Program log: Instruction: Play',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 consumed 2472 of 200000 compute units',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 success'
+]
+play
+[
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 invoke [1]',
+  'Program log: Instruction: Play',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 consumed 2521 of 200000 compute units',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 success'
+]
+play
+[
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 invoke [1]',
+  'Program log: Instruction: Play',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 consumed 2579 of 200000 compute units',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 success'
+]
+play
+[
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 invoke [1]',
+  'Program log: Instruction: Play',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 consumed 2648 of 200000 compute units',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 success'
+]
+play
+[
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 invoke [1]',
+  'Program log: Instruction: Play',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 consumed 2700 of 200000 compute units',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 success'
+]
+play
+[
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 invoke [1]',
+  'Program log: Instruction: Play',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 consumed 2781 of 200000 compute units',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 success'
+]
+play
+[
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 invoke [1]',
+  'Program log: Instruction: Play',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 consumed 2843 of 200000 compute units',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 success'
+]
+play
+[
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 invoke [1]',
+  'Program log: Instruction: Play',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 consumed 2896 of 200000 compute units',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 success'
+]
+play
+[
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 invoke [1]',
+  'Program log: Instruction: Play',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 consumed 3096 of 200000 compute units',
+  'Program H13JWUrELRVnrJX7QXTWRgUZnXWVHLHJU8iFGraT3Sn3 success'
+]
+    ✔ tie (4632ms)
